@@ -1,0 +1,24 @@
+[project]
+name = "Text_Mining"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "autocorrect>=2.6.1",
+    "contractions>=0.1.73",
+    "datasets>=4.8.4",
+    "gensim>=4.4.0",
+    "ipywidgets>=8.1.8",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "nltk>=3.9.4",
+    "num2words>=0.5.14",
+    "pyldavis>=3.4.1",
+    "ruff>=0.15.10",
+    "scikit-image>=0.26.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "wordcloud>=1.9.6",
+]
