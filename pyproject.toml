@@ -1,7 +1,7 @@
 [project]
 name = "Text_Mining"
 version = "0.1.0"
-description = "Add your description here"
+description = "NLP text mining projects: email classification and customer reviews topic modeling using LDA"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
